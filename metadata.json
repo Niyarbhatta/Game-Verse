@@ -1,0 +1,6 @@
+{
+  "name": "Gameverse – Ultimate Gaming Hub",
+  "description": "A premium full-stack AAA gaming hub featuring a comprehensive game library, authentic official guides, community discussion boards, active tournaments, user dashboards with achievements, and an intelligent AI Gaming Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

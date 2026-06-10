@@ -1,0 +1,1018 @@
+{
+  "users": [
+    {
+      "id": "admin-id",
+      "username": "admin",
+      "email": "niyarbhatta@gmail.com",
+      "passwordHash": "8c4f0aeb31a8ee56d5aef687233fbd8ebb7e56a8941f9ec91fffdb2ca03d1619",
+      "salt": "default_salt",
+      "role": "Admin",
+      "level": 10,
+      "xp": 4500,
+      "dailyClaimedAt": null,
+      "achievements": [
+        "Core Member",
+        "Platform Moderator"
+      ],
+      "favorites": [
+        "valorant",
+        "minecraft"
+      ],
+      "wishlist": [
+        "gta-v"
+      ],
+      "bookmarkedGuides": [
+        "mine-day1",
+        "val-aim"
+      ],
+      "downloadHistory": [
+        "valorant"
+      ]
+    },
+    {
+      "id": "pro-gamer-id",
+      "username": "ShroudJunior",
+      "email": "shroudjr@gameverse.gg",
+      "passwordHash": "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+      "salt": "default_salt",
+      "role": "User",
+      "level": 15,
+      "xp": 8900,
+      "dailyClaimedAt": null,
+      "achievements": [
+        "Guide Master",
+        "Tournament Champ",
+        "Top Reviewer"
+      ],
+      "favorites": [
+        "counter-strike-2",
+        "valorant"
+      ],
+      "wishlist": [],
+      "bookmarkedGuides": [
+        "cs2-meta"
+      ],
+      "downloadHistory": [
+        "counter-strike-2",
+        "valorant"
+      ]
+    },
+    {
+      "id": "user-c33ecb65-73de-4056-92a8-40119db4e143",
+      "username": "niyar",
+      "email": "tester@gmail.com",
+      "passwordHash": "ddb9c780dfcae6be466881664b58c5a567e5add31315eef13e372afc430db4e9",
+      "salt": "979101086dfa19d090c74d98285ab20d",
+      "role": "User",
+      "level": 1,
+      "xp": 0,
+      "dailyClaimedAt": null,
+      "achievements": [
+        "Newcomer Elite"
+      ],
+      "favorites": [],
+      "wishlist": [],
+      "bookmarkedGuides": [],
+      "downloadHistory": []
+    }
+  ],
+  "sessions": [
+    {
+      "userId": "user-c33ecb65-73de-4056-92a8-40119db4e143",
+      "token": "bc0cc31de9a80b6d4dbac63bbcbebfacfe620435293bfcbd1e1767909b008600",
+      "expiresAt": "2026-06-17T14:35:04.326Z"
+    }
+  ],
+  "games": [
+    {
+      "id": "bgmi",
+      "title": "BGMI (Battlegrounds Mobile India)",
+      "developer": "Krafton",
+      "publisher": "Krafton",
+      "releaseDate": "2021-07-02",
+      "genre": "Battle Royale",
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "coverUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.6,
+      "downloadCount": 145230,
+      "description": "Battlegrounds Mobile India (BGMI) is the official Indian version of PUBG Mobile. It is a highly competitive tactical battle royale shooter where 100 players land on a massive island and fight to be the last squad standing.",
+      "requirements": {
+        "minimum": [
+          "Android 6.0 or higher / iOS 11.0 or higher",
+          "At least 2 GB RAM",
+          "Stable internet connection"
+        ],
+        "recommended": [
+          "Android 10+ / iOS 14+",
+          "4 GB+ RAM",
+          "90Hz screen support"
+        ]
+      },
+      "downloadUrls": {
+        "Android": "https://play.google.com/store/apps/details?id=com.pubg.imobile",
+        "iOS": "https://apps.apple.com/in/app/battlegrounds-mobile-india/id1526436837"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=800",
+          "caption": "Drop into highly-detailed environments"
+        },
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&q=80&w=800",
+          "caption": "Intense tactical skirmishes and modern military gear"
+        }
+      ],
+      "category": "Mobile"
+    },
+    {
+      "id": "free-fire-max",
+      "title": "Free Fire MAX",
+      "developer": "Garena",
+      "publisher": "Garena",
+      "releaseDate": "2021-09-28",
+      "genre": "Battle Royale",
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "coverUrl": "https://images.unsplash.com/photo-1553481187-be93c21490a9?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.4,
+      "downloadCount": 395120,
+      "description": "Garena Free Fire MAX is designed exclusively to deliver a premium gameplay experience in Battle Royale. Enjoy a variety of exciting game modes with all Free Fire players via exclusive Firelink technology.",
+      "requirements": {
+        "minimum": [
+          "Android 4.4+ / iOS 11.0+",
+          "1.5 GB RAM",
+          "1 GB available disk space"
+        ],
+        "recommended": [
+          "Android 7+ / iOS 13+",
+          "3 GB+ RAM",
+          "2 GB available disk space"
+        ]
+      },
+      "downloadUrls": {
+        "Android": "https://play.google.com/store/apps/details?id=com.dts.freefiremax",
+        "iOS": "https://apps.apple.com/us/app/garena-free-fire-max/id1480516829"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1553481187-be93c21490a9?auto=format&fit=crop&q=80&w=800",
+          "caption": "Fast-paced, action-packed matches"
+        }
+      ],
+      "category": "Mobile"
+    },
+    {
+      "id": "cod-mobile",
+      "title": "Call of Duty: Mobile",
+      "developer": "TiMi Studio Group",
+      "publisher": "Activision",
+      "releaseDate": "2019-10-01",
+      "genre": "First-Person Shooter",
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "coverUrl": "https://images.unsplash.com/photo-1589241062272-c0a000072dfa?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.7,
+      "downloadCount": 220450,
+      "description": "Experience Console-quality HD gaming on your phone with customizable and intuitive controls, voice and text chat with your friends, and thrilling 3D graphics and sound. Battle on legendary multiplayer maps & modes.",
+      "requirements": {
+        "minimum": [
+          "Android 5.1+ / iOS 10.0+",
+          "2 GB RAM",
+          "2 GB available storage"
+        ],
+        "recommended": [
+          "Android 9.0+ / iOS 13+",
+          "4 GB+ RAM",
+          "4 GB available storage"
+        ]
+      },
+      "downloadUrls": {
+        "Android": "https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter",
+        "iOS": "https://apps.apple.com/us/app/call-of-duty-mobile/id1552528131"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=800",
+          "caption": "High fidelity multiplayer action maps"
+        }
+      ],
+      "category": "Mobile"
+    },
+    {
+      "id": "clash-of-clans",
+      "title": "Clash of Clans",
+      "developer": "Supercell",
+      "publisher": "Supercell",
+      "releaseDate": "2012-08-02",
+      "genre": "Strategy",
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "coverUrl": "https://images.unsplash.com/photo-1612287230202-1bf1d85d1bdf?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.8,
+      "downloadCount": 854003,
+      "description": "Join millions of players worldwide as you build your village, raise a clan, and compete in epic Clan Wars! Mustachioed Barbarians, fire-slinging Wizards, and other unique troops are waiting for you!",
+      "requirements": {
+        "minimum": [
+          "Android 5.0+ / iOS 11.0+",
+          "1 GB RAM",
+          "500 MB free space"
+        ],
+        "recommended": [
+          "Android 9.0+ / iOS 13+",
+          "2 GB+ RAM",
+          "1 GB free space"
+        ]
+      },
+      "downloadUrls": {
+        "Android": "https://play.google.com/store/apps/details?id=com.supercell.clashofclans",
+        "iOS": "https://apps.apple.com/us/app/clash-of-clans/id529479190"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1627856013091-fed6e4e30025?auto=format&fit=crop&q=80&w=800",
+          "caption": "Build your custom base defense structures"
+        }
+      ],
+      "category": "Mobile"
+    },
+    {
+      "id": "roblox",
+      "title": "Roblox",
+      "developer": "Roblox Corporation",
+      "publisher": "Roblox Corporation",
+      "releaseDate": "2006-09-01",
+      "genre": "Sandbox / Game Creation",
+      "platforms": [
+        "Android",
+        "iOS",
+        "PC",
+        "Xbox One",
+        "PS4"
+      ],
+      "coverUrl": "https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.5,
+      "downloadCount": 994012,
+      "description": "Roblox is the ultimate virtual universe that lets you create, share experiences with friends, and be anything you can imagine. Join millions of people and discover an infinite variety of immersive worlds created by a global community!",
+      "requirements": {
+        "minimum": [
+          "Android 5.0+ / iOS 11.0+ / Windows 7 / macOS 10.10",
+          "1 GB RAM",
+          "250 MB free space"
+        ],
+        "recommended": [
+          "Recent Android / iOS / Windows 10",
+          "4 GB+ RAM",
+          "1 GB free space"
+        ]
+      },
+      "downloadUrls": {
+        "Android": "https://play.google.com/store/apps/details?id=com.roblox.client",
+        "iOS": "https://apps.apple.com/us/app/roblox/id431946152",
+        "PC": "https://www.roblox.com/download"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&q=80&w=800",
+          "caption": "Limitless user-created multi-dimensional mini games"
+        }
+      ],
+      "category": "Mobile"
+    },
+    {
+      "id": "minecraft",
+      "title": "Minecraft",
+      "developer": "Mojang Studios",
+      "publisher": "Xbox Game Studios",
+      "releaseDate": "2011-11-18",
+      "genre": "Sandbox / Survival",
+      "platforms": [
+        "PC",
+        "Mac",
+        "PlayStation 5",
+        "Nintendo Switch",
+        "Xbox Series X/S",
+        "Android",
+        "iOS"
+      ],
+      "coverUrl": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.9,
+      "downloadCount": 785632,
+      "description": "Explore infinite worlds and build everything from the simplest of homes to the grandest of castles. Play in creative mode with unlimited resources or mine deep into the world in survival mode, fending off dangerous mobs.",
+      "requirements": {
+        "minimum": [
+          "Intel Core i3-3210 / AMD A8-7600",
+          "4 GB RAM",
+          "Intel HD Graphics 4000 or AMD Radeon R5 series",
+          "Windows 7 or newer / macOS High Sierra 10.13+"
+        ],
+        "recommended": [
+          "Intel Core i5-4690 / AMD A10-7800",
+          "8 GB RAM",
+          "GeForce 700 Series / AMD Radeon Rx 200 Series",
+          "Windows 10/11"
+        ]
+      },
+      "downloadUrls": {
+        "PC": "https://www.minecraft.net/download",
+        "Android": "https://play.google.com/store/apps/details?id=com.mojang.minecraftpe",
+        "iOS": "https://apps.apple.com/us/app/minecraft/id479516143"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&q=80&w=800",
+          "caption": "Lush sandbox voxel worlds full of secrets"
+        }
+      ],
+      "category": "PC / Console"
+    },
+    {
+      "id": "valorant",
+      "title": "Valorant",
+      "developer": "Riot Games",
+      "publisher": "Riot Games",
+      "releaseDate": "2020-06-02",
+      "genre": "Tactical Shooter",
+      "platforms": [
+        "PC"
+      ],
+      "coverUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.7,
+      "downloadCount": 521440,
+      "description": "VALORANT is a free-to-play first-person tactical hero shooter. Blend your style and experience on a global, competitive stage. You have 13 rounds to attack and defend your side using sharp gunplay and tactical abilities.",
+      "requirements": {
+        "minimum": [
+          "Intel Core 2 Duo E8400 / AMD Athlon 200GE",
+          "4 GB RAM",
+          "Intel HD 4000 / Radeon R5 200 (1GB VRAM)",
+          "Windows 10 64-bit"
+        ],
+        "recommended": [
+          "Intel i3-4150 / AMD Ryzen 3 1200",
+          "8 GB RAM",
+          "GeForce GT 730 / Radeon R7 240 (2GB VRAM)",
+          "Windows 11 (Secure Boot & TPM 2.0 active)"
+        ]
+      },
+      "downloadUrls": {
+        "PC": "https://playvalorant.com/download"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=800",
+          "caption": "High performance tactical agent combat interfaces"
+        }
+      ],
+      "category": "PC / Console"
+    },
+    {
+      "id": "fortnite",
+      "title": "Fortnite",
+      "developer": "Epic Games",
+      "publisher": "Epic Games",
+      "releaseDate": "2017-07-21",
+      "genre": "Battle Royale",
+      "platforms": [
+        "PC",
+        "PlayStation 5",
+        "Xbox Series X/S",
+        "Nintendo Switch",
+        "Android"
+      ],
+      "coverUrl": "https://images.unsplash.com/photo-1589241062272-c0a000072dfa?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.5,
+      "downloadCount": 685304,
+      "description": "Grab your gear, drop in, and make your play in Epic Games Fortnite. Team up with friends to build, fight, and compete in the legendary Battle Royale mode, or experience user-built worlds with Unreal Editor.",
+      "requirements": {
+        "minimum": [
+          "Intel Core i3-3225 3.3 GHz",
+          "4 GB RAM",
+          "Intel HD 4000 on PC/Mac",
+          "Windows 7/8/10 64-bit"
+        ],
+        "recommended": [
+          "Intel Core i5-7300U 3.5 GHz",
+          "8 GB RAM",
+          "NVIDIA GTX 960 / AMD R9 280 (2GB VRAM)",
+          "Windows 10/11 64-bit"
+        ]
+      },
+      "downloadUrls": {
+        "PC": "https://www.fortnite.com/download",
+        "Android": "https://www.fortnite.com/mobile/android"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1589241062272-c0a000072dfa?auto=format&fit=crop&q=80&w=800",
+          "caption": "Dynamic maps, building controls and massive action crossovers"
+        }
+      ],
+      "category": "PC / Console"
+    },
+    {
+      "id": "gta-v",
+      "title": "GTA V (Grand Theft Auto V)",
+      "developer": "Rockstar North",
+      "publisher": "Rockstar Games",
+      "releaseDate": "2013-09-17",
+      "genre": "Action-Adventure",
+      "platforms": [
+        "PC",
+        "PlayStation 5",
+        "Xbox Series X/S",
+        "PlayStation 4",
+        "Xbox One"
+      ],
+      "coverUrl": "https://images.unsplash.com/photo-1627856013091-fed6e4e30025?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.8,
+      "downloadCount": 890453,
+      "description": "When a young street hustler, a retired bank robber, and a terrifying psychopath find themselves entangled with some of the most frightening elements of the criminal underworld, they must pull off a series of dangerous heists.",
+      "requirements": {
+        "minimum": [
+          "Intel Core 2 Quad Q6600 @ 2.40GHz / AMD Phenom 9850 Quad-Core @ 2.5GHz",
+          "4 GB RAM",
+          "NVIDIA 9800 GT 1GB / AMD HD 4870 1GB",
+          "Windows 7 64-bit Service Pack 1"
+        ],
+        "recommended": [
+          "Intel Core i5 3470 @ 3.2GHz / AMD X8 FX-8350 @ 4GHz",
+          "8 GB RAM",
+          "NVIDIA GTX 660 2GB / AMD HD 7870 2GB",
+          "Windows 10/11 64-bit"
+        ]
+      },
+      "downloadUrls": {
+        "PC": "https://www.rockstargames.com/gta-v"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=800",
+          "caption": "Los Santos - The ultimate urban crime sandbox simulator"
+        }
+      ],
+      "category": "PC / Console"
+    },
+    {
+      "id": "league-of-legends",
+      "title": "League of Legends",
+      "developer": "Riot Games",
+      "publisher": "Riot Games",
+      "releaseDate": "2009-10-27",
+      "genre": "MOBA",
+      "platforms": [
+        "PC",
+        "Mac"
+      ],
+      "coverUrl": "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.6,
+      "downloadCount": 450210,
+      "description": "League of Legends is a team-based multiplayer online strategy game where two teams of five powerful champions face off to destroy each other's Base/Nexus. Select from over 140 champions.",
+      "requirements": {
+        "minimum": [
+          "Intel Core i3-530 / AMD Phenom II X4 910",
+          "2 GB RAM",
+          "NVIDIA GeForce 9600GT / AMD Radeon HD 6570",
+          "Windows 7 / macOS 10.12"
+        ],
+        "recommended": [
+          "Intel Core i5-3300 / AMD Ryzen 3 1200",
+          "4 GB RAM",
+          "NVIDIA GeForce GTX 560 / AMD Radeon HD 6950",
+          "Windows 10/11"
+        ]
+      },
+      "downloadUrls": {
+        "PC": "https://signup.leagueoflegends.com/en-us/signup/redownload"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1627856013091-fed6e4e30025?auto=format&fit=crop&q=80&w=800",
+          "caption": "Epic strategy battles in the Summoners Rift"
+        }
+      ],
+      "category": "PC / Console"
+    },
+    {
+      "id": "counter-strike-2",
+      "title": "Counter-Strike 2",
+      "developer": "Valve",
+      "publisher": "Valve",
+      "releaseDate": "2023-09-27",
+      "genre": "Tactical Shooter",
+      "platforms": [
+        "PC",
+        "Linux"
+      ],
+      "coverUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.8,
+      "downloadCount": 710214,
+      "description": "Counter-Strike 2 is a massive technical leap forward, powering CS:GO to next-generation tactical play. Volumetric smokes, sub-tick updates, overhauled maps, and pristine Source 2 renderer styling.",
+      "requirements": {
+        "minimum": [
+          "Intel Core i5 750 or higher",
+          "8 GB RAM",
+          "1 GB VRAM, Shader Model 5.0 compatible graphics card",
+          "Windows 10 64-bit"
+        ],
+        "recommended": [
+          "Intel Core i7 9700 or AMD Ryzen 5 3600",
+          "16 GB RAM",
+          "GeForce GTX 1070 or AMD Radeon RX 5700",
+          "Windows 11 64-bit"
+        ]
+      },
+      "downloadUrls": {
+        "PC": "https://store.steampowered.com/app/730/CounterStrike_2/"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=800",
+          "caption": "Refined smoke grenades and classic Dust II maps"
+        }
+      ],
+      "category": "PC / Console"
+    },
+    {
+      "id": "fall-guys",
+      "title": "Fall Guys",
+      "developer": "Mediatonic",
+      "publisher": "Epic Games",
+      "releaseDate": "2020-08-04",
+      "genre": "Party / Battle Royale",
+      "platforms": [
+        "PC",
+        "PlayStation 5",
+        "Xbox Series X/S",
+        "Nintendo Switch"
+      ],
+      "coverUrl": "https://images.unsplash.com/photo-1551103782-8ab07afd45c1?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.7,
+      "downloadCount": 421054,
+      "description": "Fall Guys is a free-to-play, cross-platform, massively multiplayer party royale game where you and your fellow contestants compete through escalating rounds of absurd obstacle course chaos until one lucky victor remains!",
+      "requirements": {
+        "minimum": [
+          "Intel Core i5 or AMD equivalent",
+          "8 GB RAM",
+          "NVIDIA GTX 660 or AMD Radeon HD 7950",
+          "Windows 10 64-bit"
+        ],
+        "recommended": [
+          "Intel Core i7 or AMD Ryzen 5",
+          "16 GB RAM",
+          "NVIDIA GTX 960 or AMD Radeon R9 380",
+          "Windows 11 64-bit"
+        ]
+      },
+      "downloadUrls": {
+        "PC": "https://store.epicgames.com/en-US/p/fall-guys"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1551103782-8ab07afd45c1?auto=format&fit=crop&q=80&w=800",
+          "caption": "Hilarious multiplayer stunt race runs"
+        }
+      ],
+      "category": "PC / Console"
+    },
+    {
+      "id": "stumble-guys",
+      "title": "Stumble Guys",
+      "developer": "Scopely",
+      "publisher": "Scopely",
+      "releaseDate": "2021-02-12",
+      "genre": "Party / Battle Royale",
+      "platforms": [
+        "Android",
+        "iOS",
+        "PC",
+        "Xbox One",
+        "PS4"
+      ],
+      "coverUrl": "https://images.unsplash.com/photo-1608889175123-8ec330b86f84?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.6,
+      "downloadCount": 893122,
+      "description": "Stumble Guys is a massive multiplayer party knockout game with up to 32 players online. Join millions of players and stumble to victory in this fun multiplayer physics-based battle royale!",
+      "requirements": {
+        "minimum": [
+          "Android 6.0 / iOS 12 / Windows 10",
+          "2 GB RAM",
+          "500 MB free space"
+        ],
+        "recommended": [
+          "Android 10+ / iOS 15",
+          "4 GB RAM",
+          "1 GB free space"
+        ]
+      },
+      "downloadUrls": {
+        "Android": "https://play.google.com/store/apps/details?id=com.kitkagames.fallguys",
+        "iOS": "https://apps.apple.com/us/app/stumble-guys/id1541153364",
+        "PC": "https://store.steampowered.com/app/1677740/Stumble_Guys/"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1608889175123-8ec330b86f84?auto=format&fit=crop&q=80&w=800",
+          "caption": "Crazy stumble matches with up to 32 players"
+        }
+      ],
+      "category": "Mobile"
+    },
+    {
+      "id": "among-us",
+      "title": "Among Us",
+      "developer": "Innersloth",
+      "publisher": "Innersloth",
+      "releaseDate": "2018-06-15",
+      "genre": "Social Deduction / Party",
+      "platforms": [
+        "Android",
+        "iOS",
+        "PC",
+        "Nintendo Switch",
+        "Xbox One",
+        "PS4"
+      ],
+      "coverUrl": "https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.5,
+      "downloadCount": 991204,
+      "description": "Play with 4-15 players online or via local WiFi as you attempt to prepare your spaceship for departure, but beware as one or more random players among the Crew are Impostors bent on killing everyone!",
+      "requirements": {
+        "minimum": [
+          "iOS 13.0 / Android 6.0 / Windows 7",
+          "2 GB RAM",
+          "250 MB storage space"
+        ],
+        "recommended": [
+          "Recent iOS / Android / Windows 10",
+          "4 GB RAM",
+          "500 MB storage space"
+        ]
+      },
+      "downloadUrls": {
+        "Android": "https://play.google.com/store/apps/details?id=com.innersloth.spacemafia",
+        "iOS": "https://apps.apple.com/us/app/among-us/id1351168404",
+        "PC": "https://store.steampowered.com/app/945360/Among_Us/"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&q=80&w=800",
+          "caption": "Find the hidden impostor before it is too late"
+        }
+      ],
+      "category": "Mobile"
+    },
+    {
+      "id": "gang-beasts",
+      "title": "Gang Beasts",
+      "developer": "Boneloaf",
+      "publisher": "Double Fine",
+      "releaseDate": "2017-12-12",
+      "genre": "Beat 'em up / Party",
+      "platforms": [
+        "PC",
+        "PlayStation 4",
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "coverUrl": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=600",
+      "rating": 4.6,
+      "downloadCount": 153022,
+      "description": "Gang Beasts is a silly multiplayer party game with surly gelatinous characters, brutal slapstick fight sequences, and absurd hazardous environments, set in the mean streets of Beef City.",
+      "requirements": {
+        "minimum": [
+          "Intel Core i3 or AMD equivalent",
+          "4 GB RAM",
+          "NVIDIA GTX 880 or AMD equivalent",
+          "Windows 7"
+        ],
+        "recommended": [
+          "Intel Core i5",
+          "8 GB RAM",
+          "NVIDIA GTX 970",
+          "Windows 10"
+        ]
+      },
+      "downloadUrls": {
+        "PC": "https://store.steampowered.com/app/285900/Gang_Beasts/"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=800",
+          "caption": "Brutal slapstick physics-based wrestling fights"
+        }
+      ],
+      "category": "PC / Console"
+    }
+  ],
+  "guides": [
+    {
+      "id": "mine-day1",
+      "gameId": "minecraft",
+      "type": "beginner",
+      "title": "The Perfect Day 1 Survival Guide",
+      "author": "SteveCraftMaster",
+      "content": [
+        "Step 1: Punch Trees. Gather 5-6 logs. Craft them into wooden planks and then fashion a wooden Crafting Table.",
+        "Step 2: Craft a wooden pickaxe, mine 3 pieces of cobblestone horizontally into dirt/stone cliffs, and upgrade instantly to a stone pickaxe.",
+        "Step 3: Mine 10-15 additional wood logs and further stone block parts. Build a stone sword, stone shovel, and stone pickaxe.",
+        "Step 4: Find Sheep! Kill 3 matching sheep to obtain wool for a Bed immediately. Skipping this forces you to survive a perilous first night outdoors.",
+        "Step 5: Excavate a small 3x3 stone shelter inside a hill, place torches crafted from charcoal (furnace smelt raw wooden logs using wooden planks as fuel) or coal ore, set your bed, right-click to sleep and secure your spawn point!"
+      ],
+      "likes": 850
+    },
+    {
+      "id": "mine-mining",
+      "gameId": "minecraft",
+      "type": "beginner",
+      "title": "Optimal Mining & Ore Depths Chart",
+      "author": "MineExplorer",
+      "content": [
+        "Iron Ore: Highly populated around height Y=16, though visible up to Y=256 in mountain ranges.",
+        "Coal Ore: Peaks between Y=95 and Y=136. Check mountain surfaces for easy starter coal chunks.",
+        "Gold: Available from Y=-64 to Y=32, with the peak resource rate at Y=-16. Extra gold veins appear in Badlands biomes at Y=28+.",
+        "Diamonds: Only spawns below Y=16. The mathematical sweet spot is height Y=-58 to avoid flat bedrock blocks while maximizing deep slate diamond vein spawning!",
+        "Emeralds: Only spawns in Mountain/Windswept biomes, peaking massively at Y=256. Walk summits instead of mining underground."
+      ],
+      "likes": 420
+    },
+    {
+      "id": "mine-redstone",
+      "gameId": "minecraft",
+      "type": "advanced",
+      "title": "Advanced Logic: Infinite Redstone Clock Circuits",
+      "author": "SethRedstoneLegit",
+      "content": [
+        "The Repeater Loop: Place two Redstone Repeaters facing completely opposite directions parallel to each other. Connect both ends with Redstone Dust. Tap a redstone torch and destroy it at light speed to inject a single high-frequency tick pulse.",
+        "The Hopper Clock (Etho Clock): Place two Hoppers facing directly into one another. Fit secondary comparators behind each hopper outputting signals into direct solid blocks with redstone dust and pistons. Pack exactly 1 stack (64 items) inside, generating structured periodic block pulses!",
+        "The Observer Clock: Place two Observers directly face-to-face. This generates immediate infinite tick cycles useful for high-efficiency auto sugar cane or cactus crop harvesters."
+      ],
+      "likes": 312
+    },
+    {
+      "id": "bgmi-settings",
+      "gameId": "bgmi",
+      "type": "beginner",
+      "title": "Pro Recoil & Camera Gyro Settings",
+      "author": "MortalFanBoy99",
+      "content": [
+        "Step 1: Enable Gyroscope (Always On). Gyroscope control allows millimeter precise adjustments for high recoil weapons without cluttering thumb movements.",
+        "Step 2: 3rd Person No Scope Camera Sensitivity is recommended at 120%-140%. Set Red Dot / Holographic Camera Sensitivity to 65%-80%.",
+        "Step 3: ADS Sensitivity (Camera Recoil control): 3rd Person No Scope: 95%, Red Dot: 60%, 3x Scope: 35%, 4x Scope: 25%, 6x Scope: 18%.",
+        "Step 4: Enable Quick Scope Switch for instant swapping between mid-range and primary close-quarters optics. Set peaking buttons to \"Tap + Hold\" configurations."
+      ],
+      "likes": 1220
+    },
+    {
+      "id": "val-aim",
+      "gameId": "valorant",
+      "type": "beginner",
+      "title": "Primal Aim Routines & Crosshair Placement",
+      "author": "TenZJunior",
+      "content": [
+        "Core Drill 1: The Head-Level Invariant. Always trace wall corners at head height. Keep your crosshair positioned on corners where enemies are expected to peak, minimizing horizontal swipe offsets.",
+        "Core Drill 2: Jiggle Peeking. Run to a solid corner, tap A then D rapidly to shoulder peak. This forces defensive operators with Operators or Marshals to fire early, letting you counter peak during chamber reset animations.",
+        "Core Drill 3: Firing Range Routine. Set range bots to Medium. Fire 30 rounds with standard single-taps utilizing Vandal. Target a score of 18+ before queueing competitive."
+      ],
+      "likes": 740
+    },
+    {
+      "id": "val-eco",
+      "gameId": "valorant",
+      "type": "advanced",
+      "title": "Full Team Economy Strategy & Purchasing Tiers",
+      "author": "ScreamOneTap",
+      "content": [
+        "Tier 1: Full Buy (Approx 4500 Creds). Buy heavy shields, main weapon (Vandal or Phantom), and full utility skills. Only force this buy if 4 or more team members match.",
+        "Tier 2: Light/Half Buy (Save up to 3900 for next turn). Purchase light armor and a Sheriff, Ares, or Marshall. Perfect for dynamic defense layers.",
+        "Tier 3: Full Eco (Zero Buy). Keep credits above 2000. Force opponents to trigger resource utilities without giving up high-value weapons."
+      ],
+      "likes": 531
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "title": "Riot Games announces Valorant Masters Tokyo Schedule & Stadium Revelations",
+      "category": "Esports",
+      "date": "2026-06-08",
+      "summary": "The biggest tactical shooter tournament of the summer brings together the top global franchise leagues in a brand new high-end arena in Japan.",
+      "content": "Valorant fans worldwide, prepare yourself! The Masters bracket will feature double-elimination formats. Teams from VCT Americas, EMEA, and Pacific will compete for a grand prize pool of $1,000,000. Match broadcasts will integrate volumetric 3D camera placements for Twitch and YouTube, redefining modern esports viewing standards.",
+      "imageUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=800",
+      "author": "VandrilNews"
+    },
+    {
+      "id": "news-2",
+      "title": "Minecraft 1.22 \"Echoes of the Deep\" Patch notes and Ancient Portal Mechanics",
+      "category": "Updates",
+      "date": "2026-06-05",
+      "summary": "Mojang officially deploys the deepest update yet, introducing the Deep Slate Biome updates, custom warden weapons, and Ancient City portals.",
+      "content": "The official Mojang dev diary confirms the introduction of echo-shards upgrades which allow players to build dynamic compass structures mapping death markers. Sculk block variants now absorb experience points from distance parameters, and Warden pathfinding has been overhaulled to detect subtle block vibrations.",
+      "imageUrl": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&q=80&w=800",
+      "author": "MojangInsider"
+    },
+    {
+      "id": "news-3",
+      "title": "Gameverse Open $50K BGMI Summer Championship Registrations Open Now",
+      "category": "Tournaments",
+      "date": "2026-06-09",
+      "summary": "The ultimate South Asian amateur community mobile esports league registers squads starting today. Claim your share of the massive prize!",
+      "content": "Gameverse officially launches the registrations for our annual BGMI cup. Standard squads of 4 can submit listings. Matches will play across Erangel, Miramar, and Sanhok classic layouts with official pro point rule configurations.",
+      "imageUrl": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=800",
+      "author": "GameverseOps"
+    }
+  ],
+  "tournaments": [
+    {
+      "id": "tour-1",
+      "title": "Valorant Community Elite Cup",
+      "gameId": "valorant",
+      "gameTitle": "Valorant",
+      "status": "Upcoming",
+      "registrationDeadline": "2026-06-20",
+      "matchDate": "2026-06-25",
+      "prizePool": "$5,000 USD",
+      "matchSchedule": [
+        "Round 1: Bracket Stage Single Elimination (June 25, 14:00 UTC)",
+        "Quarter-Finals: Bo3 Combat (June 26, 16:00 UTC)",
+        "Grand Finals: Bo5 Arena Showdown (June 27, 18:00 UTC)"
+      ],
+      "results": [],
+      "teamsRegistered": [
+        {
+          "teamName": "Sentinels Junior",
+          "players": [
+            "ShroudJr",
+            "TenzLover",
+            "SinatraaPro",
+            "KyedaeSlayer",
+            "WardellX"
+          ]
+        },
+        {
+          "teamName": "Apex Legends Infil",
+          "players": [
+            "ApexGod",
+            "WraithKid",
+            "OctaneMain",
+            "PathfinderFan",
+            "GibbyTank"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tour-2",
+      "title": "BGMI South Asian Amateur League",
+      "gameId": "bgmi",
+      "gameTitle": "BGMI (Battlegrounds Mobile India)",
+      "status": "Ongoing",
+      "registrationDeadline": "2026-06-05",
+      "matchDate": "2026-06-12",
+      "prizePool": "$10,000 INR Equiv",
+      "matchSchedule": [
+        "Match 1: Erangel Classic - June 12, 10:00 UTC",
+        "Match 2: Miramar Sniper Duel - June 12, 12:00 UTC",
+        "Match 3: Sanhok Forest Ambush - June 12, 14:00 UTC"
+      ],
+      "results": [
+        "1st Place: Hydra Esports Junior - 45 Points",
+        "2nd Place: Team Soul Elite - 39 Points",
+        "3rd Place: GodLike Rookies - 32 Points"
+      ],
+      "teamsRegistered": [
+        {
+          "teamName": "Hydra Esports Junior",
+          "players": [
+            "Alpha",
+            "Beta",
+            "Gamma",
+            "Delta"
+          ]
+        },
+        {
+          "teamName": "Team Soul Elite",
+          "players": [
+            "Viper",
+            "Regaltos",
+            "ClutchGod",
+            "Goblin"
+          ]
+        },
+        {
+          "teamName": "Slayers GG",
+          "players": [
+            "Gamer1",
+            "Gamer2",
+            "Gamer3",
+            "Gamer4"
+          ]
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-1",
+      "userId": "pro-gamer-id",
+      "username": "ShroudJunior",
+      "gameId": "valorant",
+      "title": "Is Vandal still better than Phantom in patch 8.11?",
+      "content": "We ran recoil resets and spray decay statistics in the firing range. Vandal still guarantees 1-shot headshot kills at 50 meters, making it the supreme gun for entry duelists, but Phantom spray control inside tight smoke layouts makes it much stronger for controllers. What do you all think?",
+      "likes": 124,
+      "likedBy": [],
+      "replies": [
+        {
+          "id": "rep-1",
+          "username": "OmenMain",
+          "content": "For controllers Phantom is 100% better because smoke bullet tracers are fully hidden!",
+          "date": "2026-06-09T18:30:00Z"
+        },
+        {
+          "id": "rep-2",
+          "username": "JettDash99",
+          "content": "Always Vandal. That 1-tap sound is pure dopamine.",
+          "date": "2026-06-09T19:15:00Z"
+        }
+      ],
+      "createdAt": "2026-06-09T17:00:00Z"
+    },
+    {
+      "id": "post-2",
+      "userId": "admin-id",
+      "username": "admin",
+      "gameId": "minecraft",
+      "title": "Weekly Community Base Showcase Challenge!",
+      "content": "Welcome players! Reply to this post with screenshots or descriptions of your ultimate survival structures. The best bases will get featured on the main Gameverse homepage next week and gain an exclusive \"Master Builder\" platform badge!",
+      "likes": 56,
+      "likedBy": [],
+      "replies": [
+        {
+          "id": "rep-3",
+          "username": "SteveCraftMaster",
+          "content": "I finished a complete 1:1 scale replica of Hogwarts Castle in survival! Took me 3 months!",
+          "date": "2026-06-10T02:00:00Z"
+        }
+      ],
+      "createdAt": "2026-06-09T22:00:00Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "userId": "pro-gamer-id",
+      "username": "ShroudJunior",
+      "gameId": "valorant",
+      "rating": 5,
+      "comment": "As a competitive shooter enthusiast, Valorant satisfies everything. Zero-latency hit registration, incredible champion abilities, and constant updates make it an addictive tactical shooter.",
+      "likes": 45,
+      "replies": [],
+      "createdAt": "2026-06-09T18:00:00Z"
+    },
+    {
+      "id": "rev-2",
+      "userId": "admin-id",
+      "username": "admin",
+      "gameId": "minecraft",
+      "rating": 5,
+      "comment": "Minecraft is the ultimate canvas for creativity. Whether you are 5 or 50 years old, it provides infinite exploration, structural architectures, and incredible relaxing sandbox loops.",
+      "likes": 21,
+      "replies": [],
+      "createdAt": "2026-06-08T12:00:00Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "not-1",
+      "userId": "pro-gamer-id",
+      "title": "Tournament Starting Soon!",
+      "message": "The Battle Royale match for BGMI is starting in 2 days. Prep your squad!",
+      "date": "2026-06-10T12:00:00Z",
+      "isRead": false
+    }
+  ],
+  "gameRequests": []
+}
